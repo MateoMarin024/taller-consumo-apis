@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #e63946;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contenedor {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#formulario {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#inputPokemon {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  text-transform: lowercase;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #e63946;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #c1121f;
+}
+
+.tarjeta-pokemon {
+  border: 3px solid #333;
+  border-radius: 12px;
+  padding: 15px;
+  background-color: #f1faee;
+}
+
+.tarjeta-pokemon img {
+  width: 150px;
+  height: 150px;
+}
+
+.tarjeta-pokemon h2 {
+  text-transform: capitalize;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.numero-pokemon {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.tipos {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tipo {
+  background-color: #457b9d;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.stats {
+  text-align: left;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.stats p {
+  margin-bottom: 4px;
+  text-transform: capitalize;
+}
+
+.habilidades {
+  font-size: 13px;
+  text-align: left;
+}
+
+.habilidades span {
+  text-transform: capitalize;
+}
+
+.mensaje-error {
+  color: #d90429;
+  font-weight: bold;
+}

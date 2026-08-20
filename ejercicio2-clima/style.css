@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contenedor {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#formulario {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#inputCiudad {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #00b4d8;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0096c7;
+}
+
+.resultado {
+  min-height: 50px;
+}
+
+.tarjeta-clima h2 {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.tarjeta-clima img {
+  width: 90px;
+}
+
+.tarjeta-clima .temperatura {
+  font-size: 40px;
+  font-weight: bold;
+  color: #0096c7;
+}
+
+.tarjeta-clima .descripcion {
+  text-transform: capitalize;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.tarjeta-clima .detalles {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+}
+
+.mensaje-error {
+  color: #d90429;
+  font-weight: bold;
+}
